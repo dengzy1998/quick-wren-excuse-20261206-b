@@ -1,0 +1,6 @@
+I only dropped the staging table, but the replica thought it was a team-building exercise and followed it into the void. [120 chars]
+It was only supposed to delete the test rows, but the migration got ambitious and promoted itself to deleting the company. [122 chars]
+I dropped the users table and the replica copied it so fast HR already scheduled my exit interview for yesterday. [113 chars]
+The migration ran fine on staging, so I ran it on prod, and now prod is a blank page with excellent uptime. [107 chars]
+I typed DROP DATABASE in the wrong terminal and the backup saw it, panicked, and deleted itself out of solidarity. [114 chars] <-- CHOSEN
+It was one typo in a migration and now the production database is a modern art installation called "Empty". [107 chars]
